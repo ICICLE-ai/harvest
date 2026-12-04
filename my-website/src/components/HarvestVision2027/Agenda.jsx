@@ -2,6 +2,7 @@ import React from 'react';
 import { Row, Col, Container } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 import { acceptedPapers, affiliationsOf } from './acceptedPapers.js';
+import charlesHeadshot from '../../assets/img/HarvestVision2027/HeadShots/CharlesElliottHeadshot.jpg';
 import '../../assets/css/CallForPosters.css';
 
 const Agenda = () => {
@@ -13,16 +14,41 @@ const Agenda = () => {
         <Row className="section-box">
           <Col xs={12} lg={12}>
             <h3>Keynote Talk</h3>
-            <ul>
-              <li><b>Speaker:</b> Charles, Google</li>
-              <li><b>Title:</b> <span className="tbd">TBD</span></li>
-              <li><b>When:</b> January 4, 2027 (Afternoon), 1 hour</li>
-              <li><b>Where:</b> Edelweiss Room, Hilton Orlando Lake Buena Vista, Disney Springs, Florida</li>
-            </ul>
+            <div className="keynote-speaker">
+              <img
+                src={charlesHeadshot}
+                alt="Charles Elliott"
+                className="keynote-headshot"
+              />
+              <ul>
+                <li><b>Speaker:</b> Charles Elliott, Google Labs</li>
+                <li><b>Title:</b> <span className="tbd">TBD</span></li>
+                <li><b>When:</b> January 4, 2027 (Afternoon), 1 hour</li>
+                <li><b>Where:</b> Edelweiss Room, Hilton Orlando Lake Buena Vista, Disney Springs, Florida</li>
+              </ul>
+            </div>
+            <p>
+              <b>Abstract:</b> <span className="tbd">TBD</span>
+            </p>
             <p>
               The keynote explores the intersection of high-performance computing, AI, and
               agriculture, drawing on Google&rsquo;s perspective on the opportunities and
               challenges across these fields.
+            </p>
+            <p>
+              <b>Speaker Bio:</b> Charles Elliott leads Science Product Strategy initiatives at
+              Google Labs, shaping AI products for scientific research. He partners with
+              scientists, universities, and R&amp;D teams to turn AI advances into practical
+              tools for discovery.
+            </p>
+            <p>
+              Previously, Charles worked at Emory University in Genomics research and served as
+              Field CTO at Google Cloud, advising education, research, and public sector
+              leaders. There, he helped schools, colleges, and ed-tech companies apply
+              generative AI to personalize learning and improve accessibility. He brings over 15
+              years of experience, starting with a consulting career in data, analytics, and AI.
+              His work spans early childhood education, machine learning applications, genomics,
+              and high-performance computing.
             </p>
           </Col>
         </Row>

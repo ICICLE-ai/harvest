@@ -180,6 +180,33 @@
     border-color: rgba(0, 0, 0, 0.3);
   }
   
+  /* Keynote speaker headshot beside the talk details (Agenda tab) */
+  .call-for-posters .keynote-speaker {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 20px;
+  }
+
+  .call-for-posters .keynote-speaker ul {
+    margin: 0;
+  }
+
+  .call-for-posters .keynote-headshot {
+    width: 140px;
+    height: 140px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  @media (max-width: 576px) {
+    .call-for-posters .keynote-speaker {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+
   /* Accepted papers list (Agenda tab) */
   .call-for-posters .accepted-papers {
     padding-left: 1.4em;
