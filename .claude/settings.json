@@ -4,7 +4,9 @@
       "Bash(git mv *)",
       "Bash(git rm *)",
       "Bash(git add *)",
-      "Bash(npx vite *)"
+      "Bash(npx vite *)",
+      "Bash(mv pp-1.jpg SunitaChoudharyHeadshot.jpg)",
+      "Bash(npm run *)"
     ]
   }
 }
