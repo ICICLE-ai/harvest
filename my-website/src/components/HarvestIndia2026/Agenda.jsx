@@ -6,7 +6,7 @@ import sunitaHeadshot from '../../assets/img/HarvestIndia2026/HeadShots/SunitaCh
 import '../../assets/css/CallForPosters.css';
 
 const PAPER_SESSION_START = 11 * 60; // 11:00, after the morning break
-const PAPER_SLOT_MINUTES = 25;
+const PAPER_SLOT_MINUTES = 24; // 20 min presentation + 4 min Q&A
 
 const clock = (minutes) =>
   `${String(Math.floor(minutes / 60)).padStart(2, '0')}:${String(minutes % 60).padStart(2, '0')}`;
@@ -30,7 +30,7 @@ const schedule = [
   { time: '10:30 - 11:00', title: 'Break' },
   {
     time: `${clock(PAPER_SESSION_START)} - ${clock(paperSessionEnd)}`,
-    title: `Paper Session (${PAPER_SLOT_MINUTES} minutes per paper)`,
+    title: 'Paper Session (20 min presentation + 4 min Q&A per paper)',
     papers,
   },
   { time: `${clock(paperSessionEnd)} - 14:00`, title: 'Lunch' },
