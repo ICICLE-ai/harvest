@@ -141,14 +141,80 @@ const Agenda = () => {
                   (ICRISAT)
                 </li>
                 <li>
-                  <b>Title:</b> High Throughput Phenotyping for Agriculture R&amp;D: Use Cases at
-                  ICRISAT
+                  <b>Title:</b> High-Throughput Phenotyping for Agricultural R&amp;D: Integrated
+                  Platforms and Use Cases at ICRISAT
+                </li>
+                <li>
+                  <b>Co-authors:</b> Tharanya Murugesan, Rekha Baddam, Srikanth Mallayee, Priyanka
+                  Gattu, Uttej Avula, Janila Pasupuleti and Damaris Odeny (ICRISAT); Adduru
+                  Sankararao (IIIT Sri City); Christiaan Vonk (PhenoSpex B.V.); Rajalakshmi P (IIT
+                  Hyderabad); Krishnaiah J (IIITDM Kurnool); Soumyashree Kar (IIT Bombay); Allen
+                  Wilson (HarvestMaster, Juniper Systems Inc.); Lee West (HIPHEN); Jule Steinert
+                  (Fraunhofer EZRT, Fraunhofer IIS)
                 </li>
                 <li><b>When:</b> Wednesday, December 16, 2026, 10:00 AM &ndash; 10:30 AM</li>
+                <li><b>Where:</b> Bengaluru, India</li>
               </ul>
             </div>
             <p>
-              <b>Abstract:</b> <span className="tbd">TBD</span>
+              <b>Abstract:</b> Agricultural research and development, particularly crop
+              improvement, continues to face a major technology gap in phenotyping. In every
+              breeding cycle, scientists must identify and select a small proportion of superior
+              lines from thousands of breeding materials. Making these selections with confidence
+              requires reliable measurements of multiple traits related to plant growth,
+              architecture, stress adaptation, productivity and end-use quality. However,
+              phenotyping in many breeding programmes remains largely manual, labour-intensive and
+              dependent on visual observations. This limits the scale, precision, repeatability and
+              timeliness of data generation, creating a bottleneck for data-driven selection and
+              accelerated genetic gain. Despite the rapid expansion of the global phenomics
+              industry, practical, crop-specific and fit-for-purpose solutions that can be
+              routinely integrated into agricultural R&amp;D and breeding pipelines remain limited.
+            </p>
+            <p>
+              At ICRISAT, we are developing and deploying an integrated, multi-scale
+              high-throughput phenotyping framework to bridge this gap, particularly for dryland
+              crops facing increasing environmental variability and climate-related stresses. The
+              framework combines complementary imaging, physiological and analytical technologies
+              to characterize plant responses from controlled environments and managed stress
+              conditions to field-scale evaluation and harvested-product quality assessment.
+            </p>
+            <p>
+              Key platforms include <b>LeasyScan</b>, a three-dimensional 24x7 imaging-based
+              high-throughput phenotyping facility capable of screening approximately 5,000
+              microplots in under two hours, enabling quantification of canopy development,
+              architecture and plant water-use-related traits. <b>Lysimeter-based
+              phenotyping</b>, supported by approximately 4,500 soil-filled cylinders, provides
+              insights into soil&ndash;plant water relations, water extraction dynamics,
+              transpiration efficiency, water-use efficiency and drought adaptation. <b>UAV-based
+              phenotyping</b> using RGB, multispectral, hyperspectral, thermal and LiDAR sensors
+              extends phenotyping to field scale, enabling rapid assessment of agronomic, canopy
+              development, stress responses and spatial variability. AI-based sensors have also
+              enabled post-harvest and nutritional assessment. These platforms are equipped with
+              advanced analytical technologies, including near-infrared spectroscopy (NIRS) for
+              rapid grain nutritional and compositional analysis, X-ray computed tomography (CT)
+              for internal structural characterization, X-ray fluorescence (XRF) for elemental
+              profiling, and HarvestMaster for high-throughput characterization of harvested
+              material and yield-related attributes.
+            </p>
+            <p>
+              Use cases across dryland crops like sorghum, pearl millet, chickpea, groundnut and
+              small millets demonstrate the application of these technologies to address practical
+              breeding and research questions. The scalability of the approach is illustrated by
+              the characterization of approximately 5,000 chickpea germplasm accessions for
+              drought, heat and salinity adaptation, supporting the identification of potential
+              donor lines for breeding. Non-destructive quality phenotyping has enabled the
+              assessment of shelling percentage and kernel grading in more than 3,000 groundnut
+              samples, while NIRS-based screening has facilitated grain protein and release of
+              high oleic groundnut varieties.
+            </p>
+            <p>
+              By integrating physiological, structural, agronomic and nutritional measurements,
+              ICRISAT connects trait discovery with field performance and end-use quality. This
+              framework demonstrates how high-throughput phenotyping can move beyond technology
+              demonstrations towards scalable, actionable solutions for routine integration into
+              breeding programmes, enabling more precise selection, improved breeding efficiency
+              and accelerated genetic gain for climate-resilient, productive and nutritious dryland
+              crops.
             </p>
             <p>
               <b>Speaker Bio:</b> Sunita Choudhary is a Scientist in Crop Physiology and
