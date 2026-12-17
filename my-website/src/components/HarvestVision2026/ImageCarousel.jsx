@@ -40,7 +40,7 @@ const tourImages = [
 ];
 
 /* ── Single Carousel ── */
-const Carousel = ({ images, label }) => {
+export const Carousel = ({ images, label }) => {
   const [current, setCurrent] = useState(0);
   const [isTransitioning, setIsTransitioning] = useState(false);
   const [direction, setDirection] = useState('next');

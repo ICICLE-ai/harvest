@@ -19,6 +19,7 @@ import IndiaImportantDates from './components/HarvestIndia2026/ImportantDates.js
 import IndiaCallForPapers from './components/HarvestIndia2026/CallForPapers.jsx';
 import IndiaCallForPosters from './components/HarvestIndia2026/CallForPosters.jsx';
 import IndiaAgenda from './components/HarvestIndia2026/Agenda.jsx';
+import IndiaImageCarousel from './components/HarvestIndia2026/ImageCarousel.jsx';
 import IndiaOrganizers from './components/HarvestIndia2026/Organizers.jsx';
 import IndiaProgramCommittee from './components/HarvestIndia2026/ProgramCommittee.jsx';
 import IndiaContact from './components/HarvestIndia2026/Contact.jsx';
@@ -55,7 +56,12 @@ const editions = [
     ),
     'call-for-papers': <IndiaCallForPapers />,
     'call-for-posters': <IndiaCallForPosters />,
-    agenda: <IndiaAgenda />,
+    agenda: (
+      <>
+        <IndiaAgenda />
+        <IndiaImageCarousel />
+      </>
+    ),
     committees: (
       <>
         <IndiaOrganizers />
