@@ -40,7 +40,9 @@ const tourImages = [
 ];
 
 /* ── Single Carousel ── */
-export const Carousel = ({ images, label }) => {
+// `captions`, if given, is one label per image and replaces `label` while that
+// image is showing.
+export const Carousel = ({ images, label, captions }) => {
   const [current, setCurrent] = useState(0);
   const [isTransitioning, setIsTransitioning] = useState(false);
   const [direction, setDirection] = useState('next');
@@ -48,6 +50,7 @@ export const Carousel = ({ images, label }) => {
   const touchStartX = useRef(null);
   const autoplayRef = useRef(null);
   const total = images.length;
+  const caption = captions?.[current] ?? label;
 
   const goTo = useCallback(
     (index, dir) => {
@@ -111,7 +114,7 @@ export const Carousel = ({ images, label }) => {
         onTouchEnd={onTouchEnd}
       >
         {/* Label */}
-        <div className="carousel-label">{label}</div>
+        <div className="carousel-label">{caption}</div>
 
         {/* Viewport */}
         <div className="carousel-viewport">
@@ -121,7 +124,7 @@ export const Carousel = ({ images, label }) => {
           >
             <img
               src={images[current]}
-              alt={`${label} photo ${current + 1}`}
+              alt={`${caption} photo ${current + 1}`}
               className="carousel-image"
               onClick={() => setLightboxOpen(true)}
               loading="lazy"
@@ -191,7 +194,7 @@ export const Carousel = ({ images, label }) => {
           </button>
           <img
             src={images[current]}
-            alt={`${label} full size ${current + 1}`}
+            alt={`${caption} full size ${current + 1}`}
             className="lightbox-image"
             onClick={(e) => e.stopPropagation()}
           />

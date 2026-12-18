@@ -24,7 +24,7 @@ const paperSessionEnd = PAPER_SESSION_START + papers.length * PAPER_SLOT_MINUTES
 // Matches the official HiPC 2026 AM workshop slot (9:00 - 13:00) and conference breaks.
 const schedule = [
   { time: '08:00 - 08:30', title: 'Registration' },
-  { time: '09:00 - 09:05', title: 'Opening Remarks' },
+  { time: '09:00 - 09:05', title: 'Opening Remarks: Dr. Dhabaleswar Panda' },
   { time: '09:05 - 10:00', title: 'Keynote Talk: Dr. Vinay Namboodiri, Google DeepMind India & University of Bath' },
   { time: '10:00 - 10:30', title: 'Invited Talk: Dr. Sunita Choudhary, ICRISAT' },
   { time: '10:30 - 11:00', title: 'Break' },
