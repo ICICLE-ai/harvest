@@ -1,5 +1,6 @@
-// Accepted papers for HARVEST-Vision 2027 (WACV 2027 workshop), in the order
-// supplied by the WACV workshop proceedings sheet. Each author's affiliation
+// Accepted papers for HARVEST-Vision 2027 (WACV 2027 workshop), in program
+// order. Oral papers carry their paper session (1 or 2) and start time; the
+// rest are presented as posters only (`posterOnly`). Each author's affiliation
 // may hold several institutions separated by "; ".
 
 const UCD = 'University of California, Davis';
@@ -17,6 +18,8 @@ export const acceptedPapers = [
   {
     title:
       'AutoAgriCV: Multi-Agent LLM Framework for Iterative Computer Vision Solution Development in Precision Agriculture',
+    session: 1,
+    time: '2:00 PM',
     contactAuthor: 'Paweł Majewski',
     contactEmail: 'pawel.majewski@pwr.edu.pl',
     authors: [
@@ -28,6 +31,8 @@ export const acceptedPapers = [
   },
   {
     title: "So what's your data about? Private and FAIR Multimodal Metadata Extraction",
+    session: 1,
+    time: '2:11 PM',
     contactAuthor: 'Yuan Garcia',
     contactEmail: 'ygarcia@g.hmc.edu',
     authors: [
@@ -41,6 +46,8 @@ export const acceptedPapers = [
   {
     title:
       'CottonBoll-UAV: Dense Small-Object Detection in UAV Imagery for Automated Cotton Yield Estimation',
+    session: 1,
+    time: '2:22 PM',
     contactAuthor: 'Prabha Sundaravadivel',
     contactEmail: 'psundaravadivel@uttyler.edu',
     authors: [
@@ -56,6 +63,8 @@ export const acceptedPapers = [
   {
     title:
       'What Chamfer Distance Misses: Coverage and Point Distribution in Masked Reconstruction of Plant Point Clouds',
+    session: 1,
+    time: '2:33 PM',
     contactAuthor: 'Yaqoob Majeed',
     contactEmail: 'ymajeed@uwyo.edu',
     authors: [
@@ -71,6 +80,8 @@ export const acceptedPapers = [
   {
     title:
       'Euca3D: A Real-World Benchmark for Point Cloud Completion in Eucalyptus Plantations',
+    session: 1,
+    time: '2:44 PM',
     contactAuthor: 'Fabrizzio Soares',
     contactEmail: 'fabrizzio@ufg.br',
     authors: [
@@ -86,6 +97,8 @@ export const acceptedPapers = [
   {
     title:
       'LocalizeSORT: Localization-based Stationary Object Tracking in Precision Agriculture',
+    session: 2,
+    time: '3:45 PM',
     contactAuthor: 'Srihari Vemuru',
     contactEmail: 'vemshari@iastate.edu',
     authors: [
@@ -100,6 +113,8 @@ export const acceptedPapers = [
   },
   {
     title: '3D Grapevine Disease Quantification and Mapping',
+    session: 2,
+    time: '3:56 PM',
     contactAuthor: 'Yu Jiang',
     contactEmail: 'yujiang@cornell.edu',
     authors: [
@@ -115,6 +130,8 @@ export const acceptedPapers = [
   {
     title:
       'Decoding Frozen Vision Representations for Training-Free Few-Shot Pineapple Detection',
+    session: 2,
+    time: '4:07 PM',
     contactAuthor: 'Manfred Gonzalez-Hernandez',
     contactEmail: 'm.gonzalez.hernandez@tue.nl',
     authors: [
@@ -133,6 +150,8 @@ export const acceptedPapers = [
   {
     title:
       'Vision-language models see more about agriculture than they report and test-time scaling remains bounded by parametric knowledge',
+    session: 2,
+    time: '4:18 PM',
     contactAuthor: 'Earl Ranario',
     contactEmail: 'ewranario@ucdavis.edu',
     authors: [
@@ -148,6 +167,8 @@ export const acceptedPapers = [
   },
   {
     title: 'Is It the Model or the Data? Measuring Dataset Quality in Agricultural Vision',
+    session: 2,
+    time: '4:29 PM',
     contactAuthor: 'Urmil Jatin Chandarana',
     contactEmail: 'uchandar@ucdavis.edu',
     authors: [
@@ -166,6 +187,8 @@ export const acceptedPapers = [
   {
     title:
       'Does It Depend on the Split? Frozen Satellite Features vs. Fine-Tuned CNNs for Tree Species Mapping',
+    session: 2,
+    time: '4:40 PM',
     contactAuthor: 'Dharani Deivasihamani',
     contactEmail: 'dharani@satsure.co',
     authors: [
@@ -178,6 +201,8 @@ export const acceptedPapers = [
   {
     title:
       'FoRGB-D: An Integrated Mobile Acquisition Platform for Eucalyptus Trunk Geometry Analysis',
+    session: 2,
+    time: '4:51 PM',
     contactAuthor: 'Fabrizzio Soares',
     contactEmail: 'fabrizzio@ufg.br',
     authors: [
@@ -195,6 +220,7 @@ export const acceptedPapers = [
   {
     title:
       'From Percentage Cards to Foundation Models: Zero-Shot Tree Height Estimation from a Single Photograph',
+    posterOnly: true,
     contactAuthor: 'Ambreen Hussain',
     contactEmail: 'Ambreen.Hussain@bcu.ac.uk',
     authors: [
@@ -212,6 +238,7 @@ export const acceptedPapers = [
   {
     title:
       'Streaming Broiler Behavior Segmentation: A Feature-Based Framework and Comparative Study',
+    posterOnly: true,
     contactAuthor: 'Tien-Yu Chi',
     contactEmail: 'tien-yu.chi@berkeley.edu',
     authors: [{ name: 'Tien-Yu Chi', affiliation: 'University of California, Berkeley' }],
@@ -220,6 +247,7 @@ export const acceptedPapers = [
   },
   {
     title: 'Hyperspectral Soil Moisture Estimation: Rule-Based and Machine Learning Perspectives',
+    posterOnly: true,
     contactAuthor: 'Jakub Nalepa',
     contactEmail: 'jnalepa@ieee.org',
     authors: [
@@ -247,6 +275,7 @@ export const acceptedPapers = [
   },
   {
     title: 'Rethinking Field 3D Reconstruction in the Era of Agentic AI',
+    posterOnly: true,
     contactAuthor: 'Yu Jiang',
     contactEmail: 'yujiang@cornell.edu',
     authors: [
@@ -262,6 +291,7 @@ export const acceptedPapers = [
   {
     title:
       'Low-Cost Instance Segmentation and Metric 3D Cut-Point Localization for Automated Raspberry Cane Pruning',
+    posterOnly: true,
     contactAuthor: 'Rajveer Dhillon',
     contactEmail: 'rdhillon@centralstate.edu',
     authors: [
