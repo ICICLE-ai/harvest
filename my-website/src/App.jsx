@@ -8,12 +8,12 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import NavBar from './components/NavBar.jsx';
 import Footer from './components/Footer.jsx';
 import EventLayout from './components/EventLayout.jsx';
-import Landing from './components/Landing.jsx';
 import IcicleTraining from './components/IcicleTraining.jsx';
 import PastEvents from './components/PastEvents.jsx';
 import { harvestIndia2026, harvestVision2027, sectionsFor } from './events.js';
 
-// Open edition — HARVEST-India 2026 (3rd Edition), HiPC 2026
+// Concluded edition — HARVEST-India 2026 (3rd Edition), HiPC 2026. It keeps the
+// tabbed layout, served under /past-events/harvest-india-2026.
 import IndiaOverview from './components/HarvestIndia2026/Overview.jsx';
 import IndiaImportantDates from './components/HarvestIndia2026/ImportantDates.jsx';
 import IndiaCallForPapers from './components/HarvestIndia2026/CallForPapers.jsx';
@@ -39,7 +39,7 @@ import VisionContact from './components/HarvestVision2027/Contact.jsx';
 import HarvestVision2026Page from './components/HarvestVision2026/Page.jsx';
 import Harvest2025Page from './components/Harvest2025/Page.jsx';
 
-// The two open editions share one route shape, minus any section an edition
+// The tabbed editions share one route shape, minus any section an edition
 // opts out of via `hiddenSections`. The slugs here must match EVENT_SECTIONS in
 // src/events.js, which is what draws the side tabs.
 const editions = [
@@ -120,20 +120,13 @@ function App() {
         <NavBar />
 
         <Routes>
-          {/* 🏠 Series landing page — pick an edition */}
-          <Route
-            path="/"
-            element={
-              <>
-                <section className="body">
-                  <Landing />
-                </section>
-                <Footer />
-              </>
-            }
-          />
+          {/* 🏠 The home page goes straight to the current edition. The old
+              "choose an edition" landing page (components/Landing.jsx) is kept
+              in the repo but no longer routed; to bring it back, render
+              <Landing /> here instead of the redirect. */}
+          <Route path="/" element={<Navigate to={harvestVision2027.basePath} replace />} />
 
-          {/* 🌾 One tab per open edition, each with its own side tabs */}
+          {/* 🌾 Tabbed editions, each with its own side tabs */}
           {editions.map((edition) => (
             <Route
               key={edition.event.id}
@@ -167,6 +160,18 @@ function App() {
           {/* 📅 Archived editions — /past-events/2025 is a published link, keep it */}
           <Route path="/past-events/harvest-vision-2026" element={<HarvestVision2026Page />} />
           <Route path="/past-events/2025" element={<Harvest2025Page />} />
+
+          {/* 🔗 HARVEST-India 2026's address before it moved to Past Events. */}
+          <Route path="/india-2026" element={<Navigate to={harvestIndia2026.basePath} replace />} />
+          {indiaSlugs
+            .filter((slug) => slug)
+            .map((slug) => (
+              <Route
+                key={`india-2026-${slug}`}
+                path={`/india-2026/${slug}`}
+                element={<Navigate to={`${harvestIndia2026.basePath}/${slug}`} replace />}
+              />
+            ))}
 
           {/* 🔗 Pre-restructure links. These were the top-level nav paths back when
               the site hosted a single edition, so keep them resolving to

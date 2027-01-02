@@ -133,7 +133,7 @@ const CallForPosters = () => {
             </p>
             <p>
               For the main submission track, please see the{' '}
-              <Link to="/india-2026/call-for-papers">Call for Papers</Link>.
+              <Link to="/past-events/harvest-india-2026/call-for-papers">Call for Papers</Link>.
             </p>
           </Col>
         </Row>

@@ -42,6 +42,12 @@
   align-items: stretch;
 }
 
+/* With only one open edition, its card spans the full row instead of
+   sitting in the left column. */
+.landing-card:only-child {
+  grid-column: 1 / -1;
+}
+
 .landing-card {
   display: flex;
   flex-direction: column;

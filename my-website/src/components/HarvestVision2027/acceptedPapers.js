@@ -8,6 +8,7 @@ import majewskiPoster from '../../assets/pdfs/HarvestVision2027/Presentations/Ma
 import majewskiSlides from '../../assets/pdfs/HarvestVision2027/Presentations/Majewski_Slides.pdf';
 import vemuruSlides from '../../assets/pdfs/HarvestVision2027/Presentations/Vemuru_Slides.pdf';
 import nalepaPoster from '../../assets/pdfs/HarvestVision2027/Presentations/Nalepa_Poster.pdf';
+import sethuraniPoster from '../../assets/pdfs/HarvestVision2027/Presentations/Sethurani_Poster.pdf';
 
 const UCD = 'University of California, Davis';
 const UFG = 'Universidade Federal de Goiás';
@@ -56,6 +57,7 @@ export const acceptedPapers = [
       'CottonBoll-UAV: Dense Small-Object Detection in UAV Imagery for Automated Cotton Yield Estimation',
     session: 1,
     time: '2:22 PM',
+    poster: sethuraniPoster,
     contactAuthor: 'Prabha Sundaravadivel',
     contactEmail: 'psundaravadivel@uttyler.edu',
     authors: [

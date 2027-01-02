@@ -25,7 +25,7 @@ const Overview = () => {
         <li>The <strong>HARVEST Workshop Series</strong> was launched to build community and cyberinfrastructure at the intersection of AI, HPC, and agriculture. This is its <strong>fourth edition</strong>.</li>
         <li>The <strong><Link to="/past-events/2025">1st edition</Link></strong> was held at the 54th International Conference on Parallel Processing (ICPP 2025) in San Diego, CA, drawing ~30 participants from academia, national labs, and industry, with travel awards for 12 rising researchers through the NSF AI Institutes Virtual Organization.</li>
         <li>The <strong><Link to="/past-events/harvest-vision-2026">2nd edition</Link></strong>, HARVEST-Vision, was held in cooperation with the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2026) in Tucson, AZ, featuring two invited talks and six peer-reviewed papers published in the WACV 2026 proceedings.</li>
-        <li>The <strong><Link to="/india-2026">3rd edition</Link></strong>, HARVEST-India, is a half-day workshop held in cooperation with HiPC 2026.</li>
+        <li>The <strong><Link to="/past-events/harvest-india-2026">3rd edition</Link></strong>, HARVEST-India, was a half-day workshop held in cooperation with HiPC 2026 in Bengaluru, India, featuring a keynote, an invited talk, and five peer-reviewed papers.</li>
         <li>The series is supported by the NSF ICICLE AI Institute, led by <strong>The Ohio State University</strong>.</li>
       </ul>
 

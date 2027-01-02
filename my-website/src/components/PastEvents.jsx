@@ -5,6 +5,15 @@ import '../assets/css/CallForPosters.css';
 
 const editions = [
   {
+    path: '/past-events/harvest-india-2026',
+    title: 'HARVEST-India 2026 (3rd Edition)',
+    subtitle: 'Third International Workshop on Applications of HPC and AI in Agriculture',
+    venue: 'In cooperation with HiPC 2026',
+    when: 'December 16, 2026 | Bengaluru, India',
+    blurb:
+      'A half-day workshop with a keynote by Dr. Vinay Namboodiri (Google DeepMind India & University of Bath), an invited talk by Dr. Sunita Choudhary (ICRISAT), and five peer-reviewed papers. The agenda, committees, and photo gallery are archived.',
+  },
+  {
     path: '/past-events/harvest-vision-2026',
     title: 'HARVEST-Vision 2026 (2nd Edition)',
     subtitle: 'Second International Workshop on Applications of CV and HPC in Agriculture',
@@ -59,10 +68,6 @@ const PastEvents = () => {
           <Col xs={12} lg={12}>
             <h3>Upcoming Editions</h3>
             <ul>
-              <li>
-                <Link to="/india-2026">HARVEST-India 2026 (3rd Edition)</Link> &mdash; a half-day
-                workshop in cooperation with HiPC 2026.
-              </li>
               <li>
                 <Link to="/vision-2027">HARVEST-Vision 2027 (4th Edition)</Link> &mdash; in
                 cooperation with WACV 2027. January 4, 2027 (Afternoon), Edelweiss Room, Disney Springs.

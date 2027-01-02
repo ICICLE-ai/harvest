@@ -16,7 +16,9 @@ export default function Landing() {
           International workshops on the applications of high-performance computing and AI in
           agriculture, hosted by the NSF ICICLE AI Institute.
         </p>
-        <p className="landing-prompt">Choose an edition:</p>
+        <p className="landing-prompt">
+          {events.length === 1 ? 'Upcoming edition:' : 'Choose an edition:'}
+        </p>
       </header>
 
       <div className="landing-choices">

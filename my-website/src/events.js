@@ -1,6 +1,7 @@
-// Descriptors for the two editions that are currently open. Each one gets a
-// top-level navbar tab and its own set of side tabs; the side tabs are the same
-// set for every edition, so they live here once.
+// Descriptors for the editions that use the tabbed layout. Open editions (in
+// `events`) get a top-level navbar tab; HARVEST-India 2026 has concluded and is
+// reached through Past Events, but keeps its side tabs. The side tabs are the
+// same set for every edition, so they live here once.
 //
 // `date` and `venue` are null while unannounced — EventLayout renders a TBD
 // badge in their place rather than the string, so grepping for "tbd" still
@@ -23,7 +24,9 @@ export const sectionsFor = (event) =>
 
 export const harvestIndia2026 = {
   id: 'india-2026',
-  basePath: '/india-2026',
+  // Moved under Past Events once the workshop concluded; App.jsx redirects the
+  // old /india-2026 links here.
+  basePath: '/past-events/harvest-india-2026',
   navLabel: 'HARVEST-India 2026',
   shortLabel: 'HARVEST-India',
   title: 'HARVEST-India 2026',
@@ -63,11 +66,13 @@ export const harvestVision2027 = {
   },
 };
 
-export const events = [harvestIndia2026, harvestVision2027];
+// Open editions: one navbar tab and one landing-page card each.
+export const events = [harvestVision2027];
 
 // Concluded editions, shown in the navbar's "Past Events" dropdown.
 export const pastEvents = [
   { label: 'All Past Events', path: '/past-events' },
+  { label: 'HARVEST-India 2026 (3rd Edition)', path: '/past-events/harvest-india-2026' },
   { label: 'HARVEST-Vision 2026 (2nd Edition)', path: '/past-events/harvest-vision-2026' },
   { label: 'HARVEST 2025 (1st Edition)', path: '/past-events/2025' },
 ];
