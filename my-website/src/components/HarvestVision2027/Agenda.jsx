@@ -33,6 +33,20 @@ const PaperList = ({ papers }) => (
           <summary>Abstract</summary>
           <p>{paper.abstract}</p>
         </details>
+        {(paper.slides || paper.poster) && (
+          <div className="accepted-paper-files">
+            {paper.slides && (
+              <a href={paper.slides} target="_blank" rel="noopener noreferrer">
+                📄 View Slides (PDF)
+              </a>
+            )}
+            {paper.poster && (
+              <a href={paper.poster} target="_blank" rel="noopener noreferrer">
+                📄 View Poster (PDF)
+              </a>
+            )}
+          </div>
+        )}
       </li>
     ))}
   </ol>

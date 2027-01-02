@@ -1,7 +1,13 @@
 // Accepted papers for HARVEST-Vision 2027 (WACV 2027 workshop), in program
 // order. Oral papers carry their paper session (1 or 2) and start time; the
-// rest are presented as posters only (`posterOnly`). Each author's affiliation
-// may hold several institutions separated by "; ".
+// rest are presented as posters only (`posterOnly`). `slides` and `poster`
+// hold the authors' PDFs where they sent them. Each author's affiliation may
+// hold several institutions separated by "; ".
+
+import majewskiPoster from '../../assets/pdfs/HarvestVision2027/Presentations/Majewski_Poster.pdf';
+import majewskiSlides from '../../assets/pdfs/HarvestVision2027/Presentations/Majewski_Slides.pdf';
+import vemuruSlides from '../../assets/pdfs/HarvestVision2027/Presentations/Vemuru_Slides.pdf';
+import nalepaPoster from '../../assets/pdfs/HarvestVision2027/Presentations/Nalepa_Poster.pdf';
 
 const UCD = 'University of California, Davis';
 const UFG = 'Universidade Federal de Goiás';
@@ -20,6 +26,8 @@ export const acceptedPapers = [
       'AutoAgriCV: Multi-Agent LLM Framework for Iterative Computer Vision Solution Development in Precision Agriculture',
     session: 1,
     time: '2:00 PM',
+    slides: majewskiSlides,
+    poster: majewskiPoster,
     contactAuthor: 'Paweł Majewski',
     contactEmail: 'pawel.majewski@pwr.edu.pl',
     authors: [
@@ -99,6 +107,7 @@ export const acceptedPapers = [
       'LocalizeSORT: Localization-based Stationary Object Tracking in Precision Agriculture',
     session: 2,
     time: '3:45 PM',
+    slides: vemuruSlides,
     contactAuthor: 'Srihari Vemuru',
     contactEmail: 'vemshari@iastate.edu',
     authors: [
@@ -248,6 +257,7 @@ export const acceptedPapers = [
   {
     title: 'Hyperspectral Soil Moisture Estimation: Rule-Based and Machine Learning Perspectives',
     posterOnly: true,
+    poster: nalepaPoster,
     contactAuthor: 'Jakub Nalepa',
     contactEmail: 'jnalepa@ieee.org',
     authors: [

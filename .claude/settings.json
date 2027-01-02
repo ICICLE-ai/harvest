@@ -7,7 +7,9 @@
       "Bash(npx vite *)",
       "Bash(mv pp-1.jpg SunitaChoudharyHeadshot.jpg)",
       "Bash(npm run *)",
-      "Bash(python3 -I -)"
+      "Bash(python3 -I -)",
+      "Bash(cd /Users/naveenkamath/Documents/GitHub/harvest/my-website && sed -n 1,40p src/components/Harvest2025/KeynotesDay1.jsx; grep -n -B2 -A12 \"href=\" src/components/Harvest2025/KeynotesDay1.jsx | head -40; ls src/assets/pdfs/; ls src/assets/pdfs/Harvest2025/Presentations | head -5; ls -la ~/Downloads/AutoAgriCV* ~/Downloads/LocalizeSORT* ~/Downloads/Wacv*)",
+      "Read(//Users/naveenkamath/Downloads/**)"
     ]
   }
 }
