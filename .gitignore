@@ -3,3 +3,6 @@ node_modules/
 **/.cache/
 **/node_modules/.cache/
 **/node_modules/.cache/gh-pages/
+
+# Raw photographer zips (20 GB): keep out of git
+my-website/src/assets/img/HarvestIndia2026/Google_Drive_Images/
